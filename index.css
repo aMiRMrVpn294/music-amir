@@ -1,0 +1,48 @@
+body {
+    margin: 10;
+    padding: 0;
+    min-height: 100vh; /* ارتفاع صفحه */
+  }
+  
+  .content {
+    padding-bottom: 100px; /* برای جلوگیری از پوشیده شدن محتوا توسط فوتر */
+  }
+  
+  .my-footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 80px; /* ارتفاع فوتر */
+  }
+  .main-header {
+    background-color: #f0f0f0; /* رنگ پس‌زمینه */
+    padding: 20px; /* فضای داخلی */
+    display: flex; /* استفاده از فلکس‌باکس برای چیدمان عناصر */
+    justify-content: space-between; /* توزیع فضا بین عناصر */
+    align-items: center; /* تراز عمودی عناصر */
+  }
+  
+  .main-header h1 {
+    font-size: 24px; /* اندازه فونت */
+    color: #333; /* رنگ متن */
+  }
+  
+  .main-header nav ul {
+    list-style: none; /* حذف نقطه لیست */
+    padding: 0; /* حذف حاشیه داخلی */
+    margin: 0; /* حذف حاشیه خارجی */
+    display: flex; /* استفاده از فلکس‌باکس برای چیدمان آیتم‌های لیست */
+  }
+  
+  .main-header nav li {
+    margin-left: 15px; /* فاصله بین آیتم‌های لیست */
+  }
+  
+  .main-header nav a {
+    text-decoration: none; /* حذف خط زیر لینک */
+    color: #555; /* رنگ لینک */
+  }
